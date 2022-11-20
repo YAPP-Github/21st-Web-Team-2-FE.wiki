@@ -1,5 +1,11 @@
 ## ESLint 확인
 
+1. **에러 코드 작성 및 ESLint 에러 확인**
+![image](https://user-images.githubusercontent.com/45627868/202909403-56baaddd-7d5b-41f3-bba6-85885f80cce7.png)
+
+2. **저장 후 ESLint 에러 fix 확인**
+![image](https://user-images.githubusercontent.com/45627868/202909470-be24c31a-fc62-4def-9101-41459b97169f.png)
+
 ## eslint 설정 속성
 ```js
 {
