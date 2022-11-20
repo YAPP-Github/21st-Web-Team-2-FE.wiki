@@ -6,6 +6,11 @@
 2. **저장 후 ESLint 에러 fix 확인**
 ![image](https://user-images.githubusercontent.com/45627868/202909470-be24c31a-fc62-4def-9101-41459b97169f.png)
 
+3. **npm run lint 로 린트 검사하기**
+  ```sh
+  npm run lint
+  ```
+
 ## eslint 설정 속성
 ```js
 {
